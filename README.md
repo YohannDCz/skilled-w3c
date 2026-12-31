@@ -35,6 +35,38 @@ Users should be able to:
 - Solution URL: [Add solution URL here](https://github.com/YohannDCz/LandingPage1/tree/main/starter-code)
 - Live Site URL: [Add live site URL here](https://yohanndcz.github.io/LandingPage1/)
 
+## Design
+
+Captured on [skilled-w3c.vercel.app](https://skilled-w3c.vercel.app): the page from top to bottom.
+
+<p align="center">
+  <img src="docs/screenshots/responsive.jpg" alt="Skilled on desktop, tablet and phone" width="100%">
+</p>
+
+### Desktop
+
+<p align="center">
+  <img src="docs/screenshots/desktop-1.jpg" alt="Skilled, desktop: Top of the page" width="32%">
+  <img src="docs/screenshots/desktop-2.jpg" alt="Skilled, desktop: Courses" width="32%">
+  <img src="docs/screenshots/desktop-3.jpg" alt="Skilled, desktop: Bottom of the page" width="32%">
+</p>
+
+### Tablet
+
+<p align="center">
+  <img src="docs/screenshots/tablet-1.jpg" alt="Skilled, tablet: Top of the page" width="24%">
+  <img src="docs/screenshots/tablet-2.jpg" alt="Skilled, tablet: Courses" width="24%">
+  <img src="docs/screenshots/tablet-3.jpg" alt="Skilled, tablet: Bottom of the page" width="24%">
+</p>
+
+### Mobile
+
+<p align="center">
+  <img src="docs/screenshots/mobile-1.jpg" alt="Skilled, mobile: Top of the page" width="19%">
+  <img src="docs/screenshots/mobile-2.jpg" alt="Skilled, mobile: Courses" width="19%">
+  <img src="docs/screenshots/mobile-3.jpg" alt="Skilled, mobile: Bottom of the page" width="19%">
+</p>
+
 ## My process
 
 ### Built with
